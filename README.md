@@ -1,7 +1,7 @@
 # node-alternative-payments
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D22.12.0-brightgreen.svg)](https://nodejs.org/)
 
 Node.js/TypeScript client library for the [Alternative Payments](https://www.alternativepayments.io/)
 API — manage customers, invoices, payment requests, transactions, payouts, and webhooks.
